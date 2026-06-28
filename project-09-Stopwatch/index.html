@@ -4,12 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch with Milliseconds</title>
     <link rel="stylesheet" href="style.css">
-    <title>Stopwatch</title>
 </head>
 
 <body>
 
+    <div class="stopwatch-container">
+        <div id="display">00:00:00.<span id="ms-display">00</span></div>
+        <div class="buttons">
+            <button id="startStopBtn" onclick="startStop()">Start</button>
+            <button id="resetBtn" onclick="reset()">Reset</button>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>

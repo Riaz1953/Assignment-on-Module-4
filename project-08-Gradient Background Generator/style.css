@@ -10,6 +10,7 @@ body {
   height: 100vh;
   background: linear-gradient(#f7f9fd 50%, #587ef4 50%);
 }
+
 .wrapper {
   width: 80vmin;
   background-color: #ffffff;

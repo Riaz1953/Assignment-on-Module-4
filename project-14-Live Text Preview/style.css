@@ -1,0 +1,64 @@
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.preview-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 450px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+h2 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #007bff;
+}
+
+.preview-box {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border: 1px dashed #bbb;
+  border-radius: 6px;
+  min-height: 50px;
+  word-wrap: break-word;
+}
+
+#textPreview {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* যখন ইনপুট খালি থাকবে তখন টেক্সটের কালার একটু হালকা দেখানোর জন্য */
+.placeholder-text {
+  color: #888 !important;
+  font-style: italic;
+}
