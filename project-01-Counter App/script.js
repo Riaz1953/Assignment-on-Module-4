@@ -1,6 +1,5 @@
 const counter = document.querySelector(".counter");
 const operation = document.querySelector(".operation");
-// const counter = document.querySelector(".counter");
 
 operation.addEventListener("click", (e) => {
   //   console.log(e.target);

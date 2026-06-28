@@ -40,19 +40,16 @@ guessBtn.addEventListener("click", () => {
     message.style.color = "orange";
   }
 
-  // Clear input field and refocus
   guessInput.value = "";
   guessInput.focus();
 });
 
-// Stop game interaction and show restart button
 function gameOver() {
   guessInput.disabled = true;
   guessBtn.disabled = true;
   restartBtn.style.display = "inline-block";
 }
 
-// Reset the game state
 restartBtn.addEventListener("click", () => {
   randomNumber = Math.floor(Math.random() * 100) + 1;
   attemptsLeft = 10;

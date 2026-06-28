@@ -1,20 +1,17 @@
 function calculate(operation) {
-  // ইনপুট ভ্যালুগুলোকে পড়া এবং ফ্লোটে কনভার্ট করা
   const num1 = parseFloat(document.getElementById("num1").value);
   const num2 = parseFloat(document.getElementById("num2").value);
   const resultElement = document.getElementById("resultValue");
 
-  // ইনপুট ভ্যালিডেশন চেক
   if (isNaN(num1) || isNaN(num2)) {
     resultElement.textContent = "Please enter both numbers!";
     resultElement.style.color = "red";
     return;
   }
 
-  resultElement.style.color = "#28a745"; // রিসেট গ্রিন কালার
+  resultElement.style.color = "#28a745";
   let result = 0;
 
-  // অপারেশন চেক করার লজিক
   switch (operation) {
     case "add":
       result = num1 + num2;
@@ -37,6 +34,5 @@ function calculate(operation) {
       result = 0;
   }
 
-  // রেজাল্ট স্ক্রিনে দেখানো (প্রয়োজনে দশমিকের পর সর্বোচ্চ ৪ ঘর রাখা)
   resultElement.textContent = Number(result.toFixed(4));
 }

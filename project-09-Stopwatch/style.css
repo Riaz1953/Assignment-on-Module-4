@@ -21,11 +21,11 @@ body {
   font-weight: bold;
   color: #333;
   margin-bottom: 20px;
-  font-family: monospace; /* Crucial so numbers don't jump around */
+  font-family: monospace;
 }
 
 #ms-display {
-  font-size: 2rem; /* Makes milliseconds slightly smaller for better hierarchy */
+  font-size: 2rem;
   color: #666;
 }
 
