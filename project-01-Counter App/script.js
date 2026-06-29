@@ -3,10 +3,10 @@ const operation = document.querySelector(".operation");
 
 operation.addEventListener("click", (e) => {
   //   console.log(e.target);
-  if (e.target.classList.contains("subtraction")) {
+  if (e.target.classList.contains("decrement")) {
     // console.log("subtraction");
     counter.innerHTML = Number(counter.innerHTML) - 1;
-  } else if (e.target.classList.contains("addition")) {
+  } else if (e.target.classList.contains("increment")) {
     // console.log("addition");
     counter.innerHTML = Number(counter.innerHTML) + 1;
   } else if (e.target.classList.contains("reset")) {
