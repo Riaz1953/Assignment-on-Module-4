@@ -11,6 +11,10 @@ function calculateAge(event) {
 
   const birthDate = new Date(birtdateInput);
   const today = new Date();
+  if (birthDate > today) {
+    resultDisplay.textContent = "Birthdate cannot be in the future!";
+    return;
+  }
 
   let years = today.getFullYear() - birthDate.getFullYear();
   let months = today.getMonth() - birthDate.getMonth();

@@ -2,6 +2,7 @@ const counter = document.querySelector(".counter");
 const operation = document.querySelector(".operation");
 
 operation.addEventListener("click", (e) => {
+  if (!e.target.classList.contains("btn")) return;
   //   console.log(e.target);
   if (e.target.classList.contains("decrement")) {
     // console.log("subtraction");

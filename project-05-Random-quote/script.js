@@ -81,13 +81,17 @@ const quotes = [
   },
 ];
 
-// Example: How to get a random quote from the array
-const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
-console.log(`"${randomQuote.text}" — ${randomQuote.author}`);
-
-const insertQuote = document.getElementById("quote");
+const quoteDisplay = document.getElementById("quote");
+const authorDisplay = document.getElementById("author");
 const button = document.querySelector("button");
-button.addEventListener("click", () => {
-  const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
-  insertQuote.innerText = `"${randomQuote.text}"`;
-});
+function generateQuote() {
+  const randomIndex = Math.floor(Math.random() * quotes.length);
+  const randomQuote = quotes[randomIndex];
+
+  quoteDisplay.textContent = `"${randomQuote.text}"`;
+  authorDisplay.textContent = `— ${randomQuote.author}`;
+}
+
+button.addEventListener("click", generateQuote);
+
+generateQuote();

@@ -1,7 +1,7 @@
 document.querySelector(".btn").addEventListener("click", randomColor);
 
 function randomColor() {
-  let letter = "0123456789ABCDEF".split("");
+  let letter = "0123456789ABCDEF";
   let color = "#";
 
   for (let i = 0; i < 6; i++) {

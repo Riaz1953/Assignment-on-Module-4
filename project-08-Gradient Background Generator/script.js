@@ -17,7 +17,7 @@ let generateGradient = () => {
   let colorTwo = randomHexColor();
   let angle = Math.floor(Math.random() * 360);
   outputColor.style.background = `linear-gradient(${angle}deg, ${colorOne}, ${colorTwo})`;
-  outputCode.value = `linear gradient(${angle}deg, ${colorOne}, ${colorTwo})`;
+  outputCode.value = `linear-gradient(${angle}deg, ${colorOne}, ${colorTwo})`;
 };
 copyBtn.addEventListener("click", () => {
   outputCode.select();
